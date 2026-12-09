@@ -508,7 +508,7 @@ footer
 ```
 
 ## OUTPUT:
-<img width="833" height="427" alt="image" src="https://github.com/user-attachments/assets/25a3e7b6-c636-42b7-b6fa-5a11a4c117b9" />
+<img width="822" height="410" alt="image" src="https://github.com/user-attachments/assets/d036646b-a092-4f5a-9215-d918455ec0e9" />
 <img width="827" height="412" alt="image" src="https://github.com/user-attachments/assets/cbbc2fce-e7c7-410d-9318-63f7bdd7a0c8" />
 <img width="813" height="412" alt="image" src="https://github.com/user-attachments/assets/d8b93d4a-2a96-45df-acc2-b5f041f1a413" />
 
